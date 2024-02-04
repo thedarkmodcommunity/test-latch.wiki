@@ -35,4 +35,5 @@ This can be achieved through a "latch" style lock.
 * move_time
 * translate
 * rotate
+* start_open
 
