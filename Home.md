@@ -20,3 +20,9 @@ This can be achieved through a "latch" style lock.
 * Though latch must pass the correct flag to the door when it is unlocked so AI can move through it
 * Must be able spawn in either locked or unlocked position
 * Must be able to handle latch being bound to door or targeting it from frame
+
+# Implementation Details
+
+* When the latch is frobable, the door(s) will not be frobable
+* When the latch is not frobable, the door(s) will be frobable
+* When the latch is open, the door will be frobable
