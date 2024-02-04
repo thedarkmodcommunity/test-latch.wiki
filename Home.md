@@ -30,10 +30,14 @@ This can be achieved through a "latch" style lock.
 * If the latch is started in open position, it should move to the open position on map start
 
 ## Spawnargs
-* trace_radius
-* latch_normal
-* move_time
-* translate
-* rotate
-* start_open
+
+| name | type | required | description | default value |
+| ---- | ---- | -------- | ----------- | ------------- |
+| trace_radius | vector | yes | view angle of latch | 90 0 0 |
+| latch_normal | vector | yes | angle perpendicular to door | 0 90 0 |
+| move_time | float | yes | elapsed time in seconds for latch to move | 1 |
+| translate | vector | yes | direction and distance to translate latch when opening | 10 0 0 |
+| rotate | vector | yes | direction and distance to rotate latch when opening | 0 0 0 |
+| start_open | float | no | 0 - start latch in closed position, 1 - start latch in open position | 0 |
+
 
