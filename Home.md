@@ -9,4 +9,14 @@ This can be achieved through a "latch" style lock.
 
 ![](https://cdn-tp3.mozu.com/24645-37138/cms/37138/files/a665cfe2-c3c0-4ca3-a9ee-d89ed6087354?quality=60&max=480&_mzcb=_1703879152693)
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/tTVMPTfJ4QU?si=Yfp5fLiq2UeCFWNP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
+[https://youtu.be/tTVMPTfJ4QU](Concept Video)
+
+# Requirements:
+
+* Must work with double and single doors
+* Must only be frobable from correct aide of door
+* Must be able to move latch freely between locked/unlocked but only when door is closed
+* AI cannot interact directly with the latch
+* Though latch must pass the correct flag to the door when it is unlocked so AI can move through it
+* Must be able spawn in either locked or unlocked position
+* Must be able to handle latch being bound to door or targeting it from frame
