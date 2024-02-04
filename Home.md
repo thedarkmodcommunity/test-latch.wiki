@@ -7,3 +7,4 @@ Offer players a means of challenge and progression through careful exploration a
 
 This can be achieved through a "latch" style lock.
 
+![](https://cdn-tp3.mozu.com/24645-37138/cms/37138/files/a665cfe2-c3c0-4ca3-a9ee-d89ed6087354?quality=60&max=480&_mzcb=_1703879152693)
