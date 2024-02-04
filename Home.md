@@ -16,7 +16,7 @@ This can be achieved through a "latch" style lock.
 * Must work with double and single doors
 * Must only be frobable from correct aide of door
 * Must be able to move latch freely between locked/unlocked but only when door is closed
-* AI cannot interact directly with the latch
+* AI cannot interact with the latch to unlock/lock the door
 * Though latch must pass the correct flag to the door when it is unlocked so AI can move through it
 * Must be able spawn in either locked or unlocked position
 * Must be able to handle latch being bound to door or targeting it from frame
