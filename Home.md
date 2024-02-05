@@ -23,6 +23,9 @@ This can be achieved through a "latch" style lock.
 
 # Implementation Details
 
+![image](https://github.com/thedarkmodcommunity/test-latch/assets/108145197/f6560108-808e-4d21-8adf-3c1e647d4149)
+
+
 * When the latch is frobable, the door(s) will not be frobable
 * When the latch is not frobable, the door(s) will be frobable
 * When the latch is open, the door will be frobable
