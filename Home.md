@@ -26,7 +26,7 @@ This can be achieved through a "latch" style lock.
 * When the latch is frobable, the door(s) will not be frobable
 * When the latch is not frobable, the door(s) will be frobable
 * When the latch is open, the door will be frobable
-* the latch will be specified to start in the open position using the spawnarg 'start_open' on the latch entity
+* the latch will be specified to start in the open position using the spawnarg 'open' on the latch entity
 * If the latch is started in open position, it should move to the open position on map start
 
 ## Spawnargs
@@ -38,6 +38,6 @@ This can be achieved through a "latch" style lock.
 | move_time | float | yes | elapsed time in seconds for latch to move | 1 |
 | translate | vector | yes | direction and distance to translate latch when opening | 10 0 0 |
 | rotate | vector | yes | direction and distance to rotate latch when opening | 0 0 0 |
-| start_open | float | no | 0 - start latch in closed position, 1 - start latch in open position | 0 |
+| open | float | no | 0 - start latch in closed position, 1 - start latch in open position | 0 |
 
 
