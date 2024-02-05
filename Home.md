@@ -28,6 +28,7 @@ This can be achieved through a "latch" style lock.
 * When the latch is open, the door will be frobable
 * the latch will be specified to start in the open position using the spawnarg 'open' on the latch entity
 * If the latch is started in open position, it should move to the open position on map start
+* If the latch is open but the door is closed, the latch must be able to be closed or the door opened.
 
 ## Spawnargs
 
