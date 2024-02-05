@@ -33,7 +33,7 @@ This can be achieved through a "latch" style lock.
 
 | name | type | required | description | default value |
 | ---- | ---- | -------- | ----------- | ------------- |
-| trace_radius | vector | yes | view angle of latch | 90 0 0 |
+| trace_radius | vector | yes | approximate radius of player arms | 4 4 4 |
 | latch_normal | vector | yes | angle perpendicular to door | 0 90 0 |
 | move_time | float | yes | elapsed time in seconds for latch to move | 1 |
 | translate | vector | yes | direction and distance to translate latch when opening | 10 0 0 |
