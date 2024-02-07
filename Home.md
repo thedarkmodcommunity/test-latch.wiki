@@ -44,7 +44,6 @@ This can be achieved through a "latch" style lock.
 | move_time | float | yes | elapsed time in seconds for latch to move | 1 |
 | translate | vector | yes | direction and distance to translate latch when opening | 10 0 0 |
 | rotate | vector | yes | direction and distance to rotate latch when opening | 0 0 0 |
-| open | float | no | 0 - start latch in closed position, 1 - start latch in open position | 0 |
 | frob_bias | float | no | sets [frob_bias](https://wiki.thedarkmod.com/index.php?title=Frobbing#Entity_Settings) on latch | 3 |
 
 
