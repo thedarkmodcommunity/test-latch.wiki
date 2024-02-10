@@ -39,11 +39,11 @@ This can be achieved through a "latch" style lock.
 
 | name | type | required | description | default value |
 | ---- | ---- | -------- | ----------- | ------------- |
-| trace_radius | vector | yes | approximate radius of player arms | 4 4 4 |
-| latch_normal | vector | yes | angle perpendicular to door | 0 90 0 |
 | move_time | float | yes | elapsed time in seconds for latch to move | 1 |
 | translate | vector | yes | direction and distance to translate latch when opening | 10 0 0 |
 | rotate | vector | yes | direction and distance to rotate latch when opening | 0 0 0 |
 | frob_bias | float | no | sets [frob_bias](https://wiki.thedarkmod.com/index.php?title=Frobbing#Entity_Settings) on latch | 3 |
+| snd_rotate | string | no | name of sound shader that will play during latch rotation | silence |
+| snd_translate | string | no | name of sound shader that will play during latch translation | silence |
 
 
