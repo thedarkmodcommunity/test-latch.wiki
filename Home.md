@@ -45,5 +45,6 @@ This can be achieved through a "latch" style lock.
 | frob_bias | float | no | sets [frob_bias](https://wiki.thedarkmod.com/index.php?title=Frobbing#Entity_Settings) on latch | 3 |
 | snd_rotate | string | no | name of sound shader that will play during latch rotation | silence |
 | snd_translate | string | no | name of sound shader that will play during latch translation | silence |
+| location_aware | float | no | if set to 1, will use the location system to only make the latch frobable if the player and the latch are in the same location.  Setting to 0 will make the latch always frobable. | 1 |
 
 
