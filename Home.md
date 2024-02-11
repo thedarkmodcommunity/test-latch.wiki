@@ -10,9 +10,6 @@ Embrace the latch pill.
 
 [Example Video](https://youtu.be/r30m3pc2nYc)
 
-[![Watch the video](https://i.stack.imgur.com/Vp2cE.png)](https://youtu.be/r30m3pc2nYc)
-
-
 Included is a new entity type and scripting for a door mounted toggle lock, or "latch", as well as new CC0 assets and prefabs:
 ![](https://cdn.discordapp.com/attachments/830506323270697001/1206010892718833694/image.png?ex=65da742b&is=65c7ff2b&hm=40076b76f14574ee98b639e44f717b93bdc28df60b1fa3b16682f627132a5d3b&)
 ![](https://cdn.discordapp.com/attachments/830506323270697001/1206011735295795281/image.png?ex=65da74f4&is=65c7fff4&hm=e6f4cce19dcbf9d43d488f64b6097f12c859eb708b541a075e0c115ac7d1ff95&)
