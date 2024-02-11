@@ -33,6 +33,7 @@ Included is a new entity type and scripting for a door mounted toggle lock, or "
 ### Latch Limitations
 * Without use of the location system it may be possible to interact with the latch from the wrong side of the door. Use of location entities is recommended.
 * AI will move through doors with an open latch, but will not interact with the latch or latched doors in the course of normal gameplay. 
+* Latches are not meant to work with pickable doors, but they don't stop lock pick functionality. Don't make the doors pickable.
 
 ## Getting Started
 
@@ -47,7 +48,7 @@ It is recommended to make use of the included latch prefabs in order to take adv
 5. **IMPORTANT**: The latches must be placed in their closed position (similar to doors).  If using the prefabs, this will be taken care of for you.
 6. Bind the latch components that cover the door to the door entity so they move with the door.
 7. **IMPORTANT**: Add a target spawnarg on the latch entity for each door that it is associated with.  If it's a double door, the latch should target both doors.
-8. If on map start you wish the latch start closed, set `locked` to `1` on the door(s).  For an open latch and unlocked door, just leave the door(s) unlocked.
+8. If on map start you wish the latch start closed, set `locked` to `1` on the door(s).  For an open latch and unlocked door, just leave the door(s) unlocked.  Do NOT set up the door to be pickable.
 9. If using location zones, ensure that the latch sits in the zone where you want it to be frobable for the player.
 
 ### Latch Entity Spawnargs
