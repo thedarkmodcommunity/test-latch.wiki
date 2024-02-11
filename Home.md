@@ -56,7 +56,7 @@ The latch state governs the door state to a large degree.  In summary:
 AI cannot interact with a door latch entity of its own volition.  It is not aware of them. However, they can open them using a `path_interact` entity.  Aside from that, if a latch is open they can interact with the door as normal.
 
 ***
-
+everything below this line to be deleted
 # TDM Latch Entity
 
 Test map for a prototype door latch entity. 
