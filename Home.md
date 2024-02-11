@@ -25,15 +25,25 @@ Latch Limitations
 * Without use of the location system it may be possible to interact with the latch from the wrong side of the door. Use of location entities is recommended.
 * AI will move through doors with an open latch, but will not interact with the latch or latched doors in the course of normal gameplay. 
 
-## Quickstart and Usage
+## Usage
 
 It is recommended to make use of the included latch prefabs in order to take advantage of preconfigured spawnargs for movement direction.  However, the standalone entities are also available should you need them.
 
+### Quickstart
+
 1. Select one of the latch_door prefabs in prefabs/doors/door_related and add it to your map.  Note that there are currently 2 flavors of latch, and they each come in a regular and small version along with a prefab for each cardinal direction.
-2. Align the latch to your door. Typically one section of the latch would cover the door and the other section would cover the door frame.  In the case of a double door, the latch should span both doors. **Ensure the latch is in the closed position**.
-3. Bind the latch components that cover the door to the door entity so they move with the door.
-4. IMPORTANT: the latch should target each door that it is associated with.  If it's a double door, the latch should target both doors.
-4. If on map start you wish the latch start closed, set 'locked' = 1 on the door(s).  For an open latch and unlocked door, just leave the door(s) unlocked.
+2. Align the latch to your door. Typically one section of the latch would cover the door and the other section would cover the door frame.  In the case of a double door, the latch should span both doors.
+3. The latches must be placed in their closed position (similar to doors).  If using the prefabs, this will be taken care of for you.
+4. Bind the latch components that cover the door to the door entity so they move with the door.
+5. IMPORTANT: target each door that it is associated with.  If it's a double door, the latch should target both doors.
+6. If on map start you wish the latch start closed, set 'locked' = 1 on the door(s).  For an open latch and unlocked door, just leave the door(s) unlocked.
+
+### Location and Frob context
+One problem we wanted to solve in was how to make the latch frobable from only one side of the door.  The solution we arrived on was to use the location system.  Quite simply, if the map is using location entities then the latch will only be frobable if it is in the same location zone as the player.
+
+If no location entities are present, by default the latches will always be frobable on closed doors.  The location check can also be disabled by setting the spawnarg `location_aware` to `0`.
+
+
 ***
 
 # TDM Latch Entity
