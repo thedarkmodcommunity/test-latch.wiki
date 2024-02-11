@@ -56,15 +56,19 @@ If no location entities are present, by default the latches will always be froba
 
 ### Latch / Door Mechanics
 The latch state governs the door state to a large degree.  In summary:
-* In general, latch and door frobability are mutually exclusive except when the door is closed and unlocked
-* If the player is on the other side of a door with a closed latch, it will be frobable but locked, indicating a potential route.
-* If the player is in front of a door with a closed latch, only the latch will be frobable. This is to avoid frob conflicts between the latch and door.
-* When the latch is closed, the door(s) will be locked
-* When the latch is opened, the door(s) will be unlocked
+* In general, latch and door frobability are mutually exclusive except when the door is closed and unlocked.
+* If the player is on the other side of a door with a closed latch it will be frobable but locked, indicating a potential route.
+* If the player is in front of a door with a closed latch only the latch will be frobable. This is to avoid frob conflicts between the latch and door.
+* When the latch is closed, the door(s) will be locked.
+* When the latch is opened, the door(s) will be unlocked.
 * When the door/latch is closed, AI will not be able to use the door even if they have the 'can_unlock' spawnarg set.
 
 ### AI Interaction
 AI cannot interact with a door latch entity of its own volition.  It is not aware of them. However, they can open them using a `path_interact` entity.  Aside from that, if a latch is open they can interact with the door as normal.
+
+Tips for working with AI:
+* If using a path_interact, immediately follow the path_interact entity with a path_wait that has a short wait time.
+* Place the the path_corner for the path_interact well away from the door so the door doesn't hit the AI when they open it.
 
 ***
 everything below this line to be deleted
