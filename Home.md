@@ -43,6 +43,16 @@ One problem we wanted to solve in was how to make the latch frobable from only o
 
 If no location entities are present, by default the latches will always be frobable on closed doors.  The location check can also be disabled by setting the spawnarg `location_aware` on the latch to `0`.
 
+### Latch / Door Mechanics
+The latch state governs the door state to a large degree.  In summary:
+* In general, latch and door frobability are mutually exclusive except when the door is closed and unlocked
+* If the player is on the other side of a door with a closed latch, it will be frobable but locked, indicating a potential route.
+* If the player is in front of a door with a closed latch, only the latch will be frobable. This is to avoid frob conflicts between the latch and door.
+* When the latch is closed, the door will be locked
+* When the latch is open, the door will be unlocked
+
+### AI Interaction
+
 
 ***
 
@@ -74,14 +84,7 @@ This can be achieved through a "latch" style lock.
 ![image](https://github.com/thedarkmodcommunity/test-latch/assets/108145197/f6560108-808e-4d21-8adf-3c1e647d4149)
 
 
-* When the latch is frobable, the door(s) will not be frobable
-* When the latch is not frobable, the door(s) will be frobable
-* When the latch is open, the door will be frobable
-* When the latch is closed, the door will be locked
-* When the latch is open, the door will be unlocked
-* the latch will be specified to start in the open position using the spawnarg 'open' on the latch entity
-* If the latch is started in open position, it should move to the open position on map start
-* If the latch is open but the door is closed, the latch must be able to be closed or the door opened.
+
 
 ## Spawnargs
 
