@@ -1,6 +1,6 @@
 # TDM Latch Pack by Frost_Salamander and Wellingtoncrab
 
-Tired of picking another lock or hunting for that missing key? Imagine The City is itself is an elaborate lock, and _you_ are the key.
+Tired of picking another lock or hunting for that missing key? Imagine The City is itself an elaborate lock, and _you_ are the key.
 
 Embrace a new progression through careful exploration and navigation of the environment. 
 
