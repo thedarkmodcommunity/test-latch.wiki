@@ -42,7 +42,7 @@ It is recommended to make use of the included latch prefabs in order to take adv
 3. **IMPORTANT**: The latches must be placed in their closed position (similar to doors).  If using the prefabs, this will be taken care of for you.
 4. Bind the latch components that cover the door to the door entity so they move with the door.
 5. **IMPORTANT**: Add a target spawnarg on the latch entity for each door that it is associated with.  If it's a double door, the latch should target both doors.
-6. If on map start you wish the latch start closed, set 'locked' = 1 on the door(s).  For an open latch and unlocked door, just leave the door(s) unlocked.
+6. If on map start you wish the latch start closed, set `locked` to `1` on the door(s).  For an open latch and unlocked door, just leave the door(s) unlocked.
 
 ### Latch Entity Spawnargs
 | name | type | description | default value |
