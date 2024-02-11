@@ -22,7 +22,7 @@ Latch Lock features:
 * Supports any model or func_static
 
 Latch Limitations
-* Without use of the location system it may be possible to interact with the latch from the wrong side of the door. Use location entities is recommended.
+* Without use of the location system it may be possible to interact with the latch from the wrong side of the door. Use of location entities is recommended.
 * AI will move through doors with an open latch, but will not interact with the latch or latched doors in the course of normal gameplay. 
 
 # TDM Latch Entity
