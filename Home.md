@@ -50,7 +50,7 @@ It is recommended to make use of the included latch prefabs in order to take adv
 | location_aware | float | if set to 1, will use the location system to only make the latch frobable if the player and the latch are in the same location.  Setting to 0 will make the latch always frobable. | 1 |
 
 ### Location and Frob context
-One problem we wanted to solve in was how to make the latch frobable from only one side of the door.  The solution we arrived on was to use the location system.  Quite simply, if the map is using location entities then the latch will only be frobable if it is in the same location zone as the player.
+One problem we wanted to solve in was how to make the latch frobable from only one side of the door.  The solution we arrived on was to use the location system.  Quite simply, if the map is using location entities then _the latch will only be frobable if it is in the same location zone as the player_.
 
 If no location entities are present, by default the latches will always be frobable on closed doors.  The location check can also be disabled by setting the spawnarg `location_aware` on the latch to `0`.
 
