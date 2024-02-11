@@ -33,7 +33,7 @@ Included is a new entity type and scripting for a door mounted toggle lock, or "
 
 ## Usage
 
-It is recommended to make use of the included latch prefabs in order to take advantage of preconfigured spawnargs for movement direction.  However, the standalone entities are also available should you need them.
+It is recommended to make use of the included latch prefabs in order to take advantage of preconfigured spawnargs.  However, the standalone entities are also available should you need them.
 
 ### Quickstart
 
