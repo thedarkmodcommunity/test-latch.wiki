@@ -31,19 +31,21 @@ Included is a new entity type and scripting for a door mounted toggle lock, or "
 * Without use of the location system it may be possible to interact with the latch from the wrong side of the door. Use of location entities is recommended.
 * AI will move through doors with an open latch, but will not interact with the latch or latched doors in the course of normal gameplay. 
 
-## Usage
+## Getting Started
 
 It is recommended to make use of the included latch prefabs in order to take advantage of preconfigured spawnargs.  However, the standalone entities are also available should you need them.
 
 ### Quickstart
 
-1. Select one of the latch_door prefabs in `prefabs/doors/door_related` and add it to your map.  Note that there are currently 2 flavors of latch, and they each come in a regular and small version along with a prefab for each cardinal direction.
-2. Align the latch to your door. Typically one section of the latch would cover the door and the other section would cover the door frame.  In the case of a double door, the latch should span both doors.
-3. **IMPORTANT**: The latches must be placed in their closed position (similar to doors).  If using the prefabs, this will be taken care of for you.
-4. Bind the latch components that cover the door to the door entity so they move with the door.
-5. **IMPORTANT**: Add a target spawnarg on the latch entity for each door that it is associated with.  If it's a double door, the latch should target both doors.
-6. If on map start you wish the latch start closed, set `locked` to `1` on the door(s).  For an open latch and unlocked door, just leave the door(s) unlocked.
-7. If using location zones, ensure that the latch sits in the zone where you want it to be frobable for the player.
+1. Head over to the [releases](https://github.com/thedarkmodcommunity/test-latch/releases) page and download the .pk4 for the latest release.
+2. Drop the .pk4 into the root of your FM folder.
+3. Select one of the latch_door prefabs in `prefabs/doors/door_related` and add it to your map.  Note that there are currently 2 flavors of latch, and they each come in a regular and small version along with a prefab for each cardinal direction.
+4. Align the latch to your door. Typically one section of the latch would cover the door and the other section would cover the door frame.  In the case of a double door, the latch should span both doors.
+5. **IMPORTANT**: The latches must be placed in their closed position (similar to doors).  If using the prefabs, this will be taken care of for you.
+6. Bind the latch components that cover the door to the door entity so they move with the door.
+7. **IMPORTANT**: Add a target spawnarg on the latch entity for each door that it is associated with.  If it's a double door, the latch should target both doors.
+8. If on map start you wish the latch start closed, set `locked` to `1` on the door(s).  For an open latch and unlocked door, just leave the door(s) unlocked.
+9. If using location zones, ensure that the latch sits in the zone where you want it to be frobable for the player.
 
 ### Latch Entity Spawnargs
 | name | type | description | default value |
