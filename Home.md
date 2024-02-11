@@ -1,3 +1,33 @@
+# TDM Latch Pack by Frost_Salamander and Wellingtoncrab
+
+Tired of picking another lock or hunting for that missing key? Imagine The City is itself is an elaborate lock, and _you_ are the key.
+
+Embrace a new progression through careful exploration and navigation of the environment. 
+
+Embrace the latch pill.
+
+![](https://cdn-tp3.mozu.com/24645-37138/cms/37138/files/a665cfe2-c3c0-4ca3-a9ee-d89ed6087354?quality=60&max=480&_mzcb=_1703879152693)
+
+[Example Video](https://youtu.be/r30m3pc2nYc)
+
+[![Watch the video](https://i.stack.imgur.com/Vp2cE.png)](https://youtu.be/r30m3pc2nYc)
+
+
+Included is a new entity type and scripting for a door mounted toggle lock, or "latch", as well as new CC0 assets and prefabs:
+![](https://cdn.discordapp.com/attachments/830506323270697001/1206010892718833694/image.png?ex=65da742b&is=65c7ff2b&hm=40076b76f14574ee98b639e44f717b93bdc28df60b1fa3b16682f627132a5d3b&)
+![](https://cdn.discordapp.com/attachments/830506323270697001/1206011735295795281/image.png?ex=65da74f4&is=65c7fff4&hm=e6f4cce19dcbf9d43d488f64b6097f12c859eb708b541a075e0c115ac7d1ff95&)
+
+Latch Lock features:
+* Supports single and double doors across all cardinal directions, as well as trap doors
+* Uses the location system to handle context sensitive door and latch frob highlights
+* Automatically determines the correct latch state on map start based on the target doors "locked" spawnarg
+* Options for latch rotate, translate, or both with unique sound slots for each
+* Supports any model or func_static
+
+Latch Limitations
+* Without use of the location system it may be possible to interact with the latch from the wrong side of the door. Use location entities is recommended.
+* AI will move through doors with an open latch, but will not interact with the latch or latched doors in the course of normal gameplay. 
+
 # TDM Latch Entity
 
 Test map for a prototype door latch entity. 
