@@ -50,9 +50,10 @@ The latch state governs the door state to a large degree.  In summary:
 * If the player is in front of a door with a closed latch, only the latch will be frobable. This is to avoid frob conflicts between the latch and door.
 * When the latch is closed, the door will be locked
 * When the latch is open, the door will be unlocked
+* When the door/latch is closed, AI will not be able to use the door even if they have the 'can_unlock' spawnarg set.
 
 ### AI Interaction
-
+AI cannot interact with a door latch entity of its own volition.  It is not aware of them. However, they can open them using a `path_interact` entity.  Aside from that, if a latch is open they can interact with the door as normal.
 
 ***
 
