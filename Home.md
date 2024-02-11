@@ -8,8 +8,11 @@ Embrace the latch pill.
 
 ![](https://cdn-tp3.mozu.com/24645-37138/cms/37138/files/a665cfe2-c3c0-4ca3-a9ee-d89ed6087354?quality=60&max=480&_mzcb=_1703879152693)
 
-**Example Video:**
+Example Video:
+
 [![Example Video](https://img.youtube.com/vi/r30m3pc2nYc/maxresdefault.jpg)](https://youtu.be/r30m3pc2nYc)
+
+***
 
 Included is a new entity type and scripting for a door mounted toggle lock, or "latch", as well as new CC0 assets and prefabs:
 ![](https://cdn.discordapp.com/attachments/830506323270697001/1206010892718833694/image.png?ex=65da742b&is=65c7ff2b&hm=40076b76f14574ee98b639e44f717b93bdc28df60b1fa3b16682f627132a5d3b&)
