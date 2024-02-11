@@ -38,6 +38,17 @@ It is recommended to make use of the included latch prefabs in order to take adv
 5. IMPORTANT: target each door that it is associated with.  If it's a double door, the latch should target both doors.
 6. If on map start you wish the latch start closed, set 'locked' = 1 on the door(s).  For an open latch and unlocked door, just leave the door(s) unlocked.
 
+### Latch Entity Spawnargs
+| name | type | description | default value |
+| ---- | ---- |  ----------- | ------------- |
+| move_time | float | elapsed time in seconds for latch to move | dependent on latch type |
+| translate | vector | direction and distance to translate latch when opening | dependent on latch type |
+| rotate | vector | direction and distance to rotate latch when opening | dependent on latch type |
+| frob_bias | float | sets [frob_bias](https://wiki.thedarkmod.com/index.php?title=Frobbing#Entity_Settings) on latch | 3 |
+| snd_rotate | string | name of sound shader that will play during latch rotation | dependent on latch type|
+| snd_translate | string | name of sound shader that will play during latch translation | dependent on latch type |
+| location_aware | float | if set to 1, will use the location system to only make the latch frobable if the player and the latch are in the same location.  Setting to 0 will make the latch always frobable. | 1 |
+
 ### Location and Frob context
 One problem we wanted to solve in was how to make the latch frobable from only one side of the door.  The solution we arrived on was to use the location system.  Quite simply, if the map is using location entities then the latch will only be frobable if it is in the same location zone as the player.
 
@@ -48,8 +59,8 @@ The latch state governs the door state to a large degree.  In summary:
 * In general, latch and door frobability are mutually exclusive except when the door is closed and unlocked
 * If the player is on the other side of a door with a closed latch, it will be frobable but locked, indicating a potential route.
 * If the player is in front of a door with a closed latch, only the latch will be frobable. This is to avoid frob conflicts between the latch and door.
-* When the latch is closed, the door will be locked
-* When the latch is open, the door will be unlocked
+* When the latch is closed, the door(s) will be locked
+* When the latch is opened, the door(s) will be unlocked
 * When the door/latch is closed, AI will not be able to use the door even if they have the 'can_unlock' spawnarg set.
 
 ### AI Interaction
@@ -89,14 +100,6 @@ This can be achieved through a "latch" style lock.
 
 ## Spawnargs
 
-| name | type | required | description | default value |
-| ---- | ---- | -------- | ----------- | ------------- |
-| move_time | float | yes | elapsed time in seconds for latch to move | 1 |
-| translate | vector | yes | direction and distance to translate latch when opening | 10 0 0 |
-| rotate | vector | yes | direction and distance to rotate latch when opening | 0 0 0 |
-| frob_bias | float | no | sets [frob_bias](https://wiki.thedarkmod.com/index.php?title=Frobbing#Entity_Settings) on latch | 3 |
-| snd_rotate | string | no | name of sound shader that will play during latch rotation | silence |
-| snd_translate | string | no | name of sound shader that will play during latch translation | silence |
-| location_aware | float | no | if set to 1, will use the location system to only make the latch frobable if the player and the latch are in the same location.  Setting to 0 will make the latch always frobable. | 1 |
+
 
 
