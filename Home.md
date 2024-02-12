@@ -25,15 +25,16 @@ Included is a new entity type and scripting for a door mounted toggle lock, or "
 
 ### Latch Lock Features
 * Supports single and double doors across all cardinal directions, as well as trap doors
-* Uses the location system to handle context sensitive door and latch frob highlights
-* Automatically determines the correct latch state on map start based on the target doors "locked" spawnarg
-* Options for latch rotate, translate, or both with unique sound slots for each
+* Uses the location system to handle context sensitive frob highlighting of latches and doors
+* Automatically determines the correct latch state on map start based on the targeted doors "locked" spawnarg
+* Options for rotate, translate, or both with unique sound slots for each
 * Supports any model or func_static
 
 ### Latch Limitations
 * Without use of the location system it may be possible to interact with the latch from the wrong side of the door. Use of location entities is recommended.
-* AI will move through doors with an open latch, but will not interact with the latch or latched doors in the course of normal gameplay. 
-* Latches are not meant to work with pickable doors, but they don't stop lock pick functionality. Don't make the doors pickable.
+* AI will not interact with the latch or latched doors in the course of normal gameplay. The can however use and move through doors normally when the latch is open
+* Latches are not intended to be used with pickable doors, but they don't prevent lock pick functionality. Recommended you don't make the doors pickable.
+* Latches which end their rotate or translate with their origin in the void will not be useable, so be aware of your model of func_statics origin.
 
 ## Getting Started
 
