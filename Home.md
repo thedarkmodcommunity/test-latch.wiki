@@ -43,7 +43,7 @@ It is recommended to make use of the included latch prefabs in order to take adv
 
 1. Head over to the [releases](https://github.com/thedarkmodcommunity/test-latch/releases) page and download the .pk4 for the latest release.
 2. Drop the .pk4 into the root of your FM folder.
-3. If you are already using custom scripts in your FM and have a `scripts/tdm_custom_scripts.script` file present in your FM folder, add  the line `#include "script/tdm_latch.script".  Otherwise, you don't need to do anything.
+3. If you are already using custom scripts in your FM and have a `scripts/tdm_custom_scripts.script` file present in your FM folder, add  the line `#include "script/tdm_latch.script"`.  Otherwise, you don't need to do anything.
 4. Select one of the latch_door prefabs in `prefabs/doors/door_related` and add it to your map.  Note that there are currently 2 flavors of latch, and they each come in a regular and small version along with a prefab for each cardinal direction.
 5. Align the latch to your door. Typically one section of the latch would cover the door and the other section would cover the door frame.  In the case of double doors, the latch should span both doors.
 6. **IMPORTANT**: The latches must be placed in their closed position (similar to doors).  If using the prefabs, this will be taken care of for you.
