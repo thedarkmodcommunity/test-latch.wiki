@@ -4,7 +4,7 @@ Tired of picking another lock or hunting for that missing key? Imagine The City 
 
 Embrace a new progression through careful exploration and navigation of the environment. 
 
-Embrace the latch pill.
+[Embrace the latch pill.](https://github.com/thedarkmodcommunity/test-latch/releases)
 
 ![](https://cdn-tp3.mozu.com/24645-37138/cms/37138/files/a665cfe2-c3c0-4ca3-a9ee-d89ed6087354?quality=60&max=480&_mzcb=_1703879152693)
 
