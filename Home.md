@@ -2,7 +2,7 @@
 
 Tired of picking another lock or hunting for that missing key? Imagine The City is itself an elaborate lock, and _you_ are the key.
 
-Embrace a new progression through careful exploration and navigation of the environment. 
+Embrace progression through careful exploration and navigation of the environment. 
 
 [Embrace the latch pill.](https://github.com/thedarkmodcommunity/test-latch/releases)
 
