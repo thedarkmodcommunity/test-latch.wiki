@@ -25,7 +25,7 @@ Included is a new entity type and scripting for a door mounted toggle lock, or "
 
 ### Latch Lock Features
 * Supports single and double doors across all cardinal directions, as well as trap doors
-* Uses the location system to handle context sensitive frob highlighting of latches and doors
+* Uses the location system to handle context sensitive frob highlighting of the latch and the doors
 * Automatically determines the correct latch state on map start based on the targeted doors "locked" spawnarg
 * Options for rotate, translate, or both with unique sound slots for each
 * Supports any model or func_static
